@@ -1,0 +1,54 @@
+# ===== Maven 编译输出 =====
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# ===== Eclipse =====
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ===== NetBeans =====
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ===== VS Code =====
+.vscode/
+
+# ===== macOS =====
+.DS_Store
+
+# ===== 操作系统临时文件 =====
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ===== 日志文件 =====
+*.log
+logs/
+
+# ===== 系统/环境配置文件 =====
+.env
+.env.local
+*.local
+
+# ===== AI 模型文件（太大，自行下载） =====
+models/
